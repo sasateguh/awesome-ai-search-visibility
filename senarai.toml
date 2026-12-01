@@ -20,6 +20,8 @@ kecuali = [
   "alirezarezvani/claude-code-aso-skill",
   "alternbits/awesome-ai-visibility",
   "amplifying-ai/awesome-generative-engine-optimization",
+  "ankurmans/caldrin-search-oss",
+  "aramshakh/seo-ai-visibility-stack",
   "beihaili/Get-Started-with-Web3",
   "beyondtahir/beyondseo",
   "buildingopen/opengtm",
@@ -50,6 +52,7 @@ kecuali = [
   "indranilbanerjee/contentforge",
   "indranilbanerjee/digital-marketing-pro",
   "izak-fisher/generative-engine-optimization-tools",
+  "JasonColapietro/suede-creator-skills",
   "jdevalk/specification.website",
   "JeffLi1993/saas-seo-playbook",
   "JonImmsWordpressDev/stratawp-seo",
@@ -71,6 +74,7 @@ kecuali = [
   "RankSpotAI/awesome-geo-tools",
   "RankSpotAI/awesome-seo-agent-skills",
   "RankSpotAI/awesome-seo-mcp",
+  "rootsiemen/seo-agent-tools",
   "Ryze-AI-Adgent/open-seo-mcp-skills",
   "sceneview/sceneview",
   "seranking/seo-skills",
@@ -101,6 +105,7 @@ kecuali = [
   "Xwh630/ai-agent-handbook",
   "younatics/MotionBook",
   "YunYouJun/valaxy",
+  "Zen-Labs-Corp/hatamoto",
 ]
 
 [en]
@@ -441,3 +446,11 @@ kategori = "kajian"
 [[entri]]
 repo = "Wu-beining/MAGEO"
 kategori = "kajian"
+
+[[entri]]
+repo = "BeatAPI/BeatGEO"
+kategori = "pantau"
+
+[[entri]]
+repo = "AlexjComeau/marmalade"
+kategori = "pantau"
